@@ -11,9 +11,8 @@ public class Ponto {
 
     @Override
     public String toString() {
-        return "(" + coordenadaX + ", " + coordenadaY + ")";
+        return "(" +  coordenadaX + ", " + coordenadaY + ')';
     }
-
 
     public int getCoordenadaX() {
         return coordenadaX;
